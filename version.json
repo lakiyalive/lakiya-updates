@@ -1,6 +1,6 @@
 {
-  "version": "4.34",
-  "notes": "Update test version",
+  "version": "4.35",
+  "notes": "Update test 2 - second update works",
   "download": "https://github.com/lakiyalive/lakiya-updates/releases/latest/download/LAKIYA-Pro-Optimizer.exe",
-  "sha256": "feb36221118fe2c64e4836df088e51c6acc8d5b173bf2b75e1c41c7673fc4a2a"
+  "sha256": "134f7289cea0941d3a44ebb7288461f96468da356dee9b6342951be6b41505cd"
 }
