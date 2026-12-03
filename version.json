@@ -1,6 +1,6 @@
 {
-  "version": "4.35",
-  "notes": "Update test 2 - second update works",
+  "version": "4.36",
+  "notes": "Discord and WhatsApp buttons, licence can be disabled remotely",
   "download": "https://github.com/lakiyalive/lakiya-updates/releases/latest/download/LAKIYA-Pro-Optimizer.exe",
-  "sha256": "134f7289cea0941d3a44ebb7288461f96468da356dee9b6342951be6b41505cd"
+  "sha256": "8f1fb14c57c548777814ec3d5eeb2f4694775107bad730e6398e02ac7c1ecdef"
 }
