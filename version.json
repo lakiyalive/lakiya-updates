@@ -1,6 +1,6 @@
 {
-  "version": "4.37",
-  "notes": "Live Lean Mode (fewer background processes), Discord and WhatsApp buttons, remote licence disable",
+  "version": "4.38",
+  "notes": "Live Lean Mode, Discord and WhatsApp buttons, remote licence disable, more app-like window",
   "download": "https://github.com/lakiyalive/lakiya-updates/releases/latest/download/LAKIYA-Pro-Optimizer.exe",
-  "sha256": "e58e150e3a9364e293e369e01a0a2e47b15ef896db687fa804166afb270fde4d"
+  "sha256": "47cc148939157d886a34dfd5da5c2f5ab9c23c2eb4eaf7929b88916524c1d5e9"
 }
